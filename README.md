@@ -1,5 +1,40 @@
 # Ontario School Explorer
 
+## My Contributions — Yiheng Wu
+
+As a member of the STA313 Data Visualization
+project team at the University of Toronto,
+I contributed to data preparation, geographic
+data collection, and interaction design.
+
+### Data Collection and Preparation
+- Researched, evaluated, and cleaned datasets
+  related to Ontario secondary schools.
+- Collected geographic data to support
+  interactive map visualizations.
+- Identified additional datasets to support
+  meaningful school comparisons.
+
+### Visualization and Interaction Design
+- Reviewed the Explore, Select, and Compare
+  pages to identify usability issues.
+- Proposed improvements to navigation,
+  layout, and user interaction.
+- Collaborated with team members to refine
+  the dashboard design.
+
+### Project Information
+- Course: STA313 — Data Visualization
+- Institution: University of Toronto
+- Project Type: Collaborative Academic Project
+- Date: December 2026
+
+[Live Demo](https://ruirax.shinyapps.io/ontario-school-explorer/)
+
+[Original Group Repository](https://github.com/Xinyao-Lyra-Xu/STA313_ontario-school-explorer)
+
+---
+
 **Live app:** <https://ruirax.shinyapps.io/ontario-school-explorer/> (shinyapps.io account: `ruirax`). The live deployment is separate from this repository: feature-branch changes appear there only after integration and redeployment.
 
 **Working on the final version?** Start with [docs/TEAM_PLAN.md](docs/TEAM_PLAN.md) (modules, file ownership, timeline, task briefs) and [docs/DESIGN_DIRECTION.md](docs/DESIGN_DIRECTION.md) (visual and interaction standard).
